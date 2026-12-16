@@ -444,7 +444,14 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .vw.at-foot{opacity:0;transform:translateY(20px) scale(.92);pointer-events:none}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://alfa-grupp.ru/#site","url":"https://alfa-grupp.ru/","name":"АЛЬФА ГРУПП","publisher":{"@id":"https://alfa-grupp.ru/#company"}}</script>
-</head>
+<style>
+#guide{padding-top:0;scroll-margin-top:96px}#guide .ag-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#guide h2{font-size:clamp(26px,3vw,40px);margin:0 0 24px}#guide h3{margin:0 0 12px;font-size:21px}
+#guide .ag-cols>div{padding:clamp(20px,2.1vw,32px);border-radius:24px;background:white}
+#guide .ag-cols a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45;font-weight:650;text-decoration:none;color:var(--ink)}
+#guide .ag-cols a:after{content:"↗";color:var(--red);font-size:18px}#guide .ag-cols a:hover{color:var(--red)}
+@media(max-width:850px){#guide .ag-cols{grid-template-columns:1fr}}
+</style></head>
 <body>
 <a class="skip" href="#main">К основному содержанию</a>
 
@@ -565,6 +572,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   </div>
 </section>
 
+<section id="guide" aria-labelledby="guide-title"><div class="wrap"><h2 class="h-up" id="guide-title">Маршруты и <span class="accent">расчёты</span></h2><div class="ag-cols"><div><h3>Доставка груза</h3><a href="/perevozki/moskva-irkutsk/">Из Москвы в Иркутск</a><a href="/baza/sostav-stavki/">Из чего складывается ставка</a><a href="/baza/fura-ili-konteyner/">Фура или контейнер</a><a href="/baza/srok-dostavki/">Срок от склада до склада</a></div><div><h3>Перевозчикам</h3><a href="/perevozchikam/">Предложить машину</a><a href="/perevozchikam/novosibirsk-irkutsk/">Новосибирск → Иркутск</a><a href="/perevozchikam/moskva-irkutsk/">Москва → Иркутск для перевозчика</a><a href="/baza/tara-40-hc/">Масса порожнего 40 HC</a></div><div><h3>Расчёты и габариты</h3><a href="/instrumenty/gabarity/">Объём и вес груза</a><a href="/instrumenty/sravnenie-stavok/">Сравнить две ставки</a><a href="/baza/40-dc-hc/">Размеры 40 DC и 40 HC</a><a href="/baza/dannye-dlya-rascheta/">Данные для расчёта</a></div></div></div></section>
 <!-- УСЛУГИ -->
 <section id="services" style="padding-top:0" aria-labelledby="svc-h">
   <div class="wrap">
@@ -817,7 +825,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
       <h3 class="ft-h">Навигация</h3>
       <ul>
         <li><a href="#services">Услуги</a></li>
-        <li><a href="#how">Как мы работаем</a></li>
+        <li><a href="#guide">Маршруты и расчёты</a></li><li><a href="/perevozchikam/">Перевозчикам</a></li><li><a href="#how">Как мы работаем</a></li>
         <li><a href="#why">Почему мы</a></li>
         <li><a href="#about">О компании</a></li>
         <li><a href="#faq">Вопросы и ответы</a></li>
